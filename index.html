@@ -221,7 +221,7 @@ function setPhoto(img,sn){
   (PHQ[w]=PHQ[w]||[]).push(function(){if(PH[sn])img.src=PH[sn]});
   if(PHS[w]===1||PHS[w]===2)return;
   PHS[w]=1;
-  var s=document.createElement("script");s.src="photos/w"+w+".js";
+  var s=document.createElement("script");s.src="Photos/w"+w+".js";
   s.onerror=function(){PHS[w]=0;s.remove()};
   document.head.appendChild(s);
 }
